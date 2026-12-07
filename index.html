@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en" class="intro-lock">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jayesh Sawlani — Portfolio</title>
+  <meta name="description" content="Jayesh Sawlani — Associate Demo Lab Engineer and MCA graduate building with AI, cybersecurity and automation.">
+  <meta name="theme-color" content="#050507">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="webgl" aria-hidden="true"></canvas>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <button class="skip-intro" id="skipIntro" type="button">Skip intro ↵</button>
+  <div class="hero-sub" id="heroSub"><b>Jayesh</b>Demo Lab Engineer</div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <aside class="side-social" id="sideSocial" aria-label="Find me online"></aside>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Jayesh Sawlani, home"><span class="logo-mark"></span>Jayesh Sawlani</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" data-nav="home">Home</a></li>
+      <li><a href="#about" data-nav="about">About</a></li>
+      <li><a href="#expertise" data-nav="expertise">Expertise</a></li>
+      <li><a href="#projects" data-nav="projects">Projects</a></li>
+      <li><a href="#journey" data-nav="journey">Journey</a></li>
+      <li><a href="#play" data-nav="play">Play</a></li>
+      <li><a href="#contact" data-nav="contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home" aria-label="Intro">
+      <div class="hero-fallback"><h1>Portfolio</h1></div>
+      <div class="hero-meta">
+        <span class="hide-sm">AI · Security · Automation</span>
+        <a href="#about"><span class="scroll-line"></span>About me</a>
+        <span class="hide-sm">Bengaluru · IST</span>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about" id="about">
+      <div class="ambient" aria-hidden="true"><i style="--x:55%;--y:-10%"></i><i style="--x:-15%;--y:45%"></i></div>
+      <div class="wrap">
+        <span class="eyebrow reveal">01 — About me</span>
+        <div class="about-grid">
+          <h2 class="about-title reveal">Intro<span class="accent">.</span></h2>
+          <div class="bio reveal" style="--d:.1s">
+            <p>I'm Jayesh. I'm an MCA graduate and <strong>Associate Demo Lab Engineer at Aquera</strong>, and I like turning ideas into things that actually work.</p>
+            <p>My interests sit where <strong>Artificial Intelligence</strong>, emerging technology and <strong>security</strong> meet. My background in Information Security and Blockchain shaped how I build: secure, reliable and responsible by default. At work I build automation that keeps complex enterprise environments running on their own. After hours I'm building <strong>ATOM</strong>, a private AI assistant that runs on my own machine.</p>
+            <p>Staying relevant in tech takes more than keeping up. It takes curiosity, continuous learning and the willingness to build something new.</p>
+          </div>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat"><div class="stat-num"><span data-count="9">0</span></div><div class="stat-label">certifications earned, from Anthropic to IBM</div></div>
+          <div class="stat"><div class="stat-num"><span data-count="4">0</span></div><div class="stat-label">open-source projects on GitHub</div></div>
+          <div class="stat"><div class="stat-num"><span data-count="1">0</span><sup>+ yr</sup></div><div class="stat-label">industry experience in automation</div></div>
+          <div class="stat"><div class="stat-num"><span data-count="83">0</span><sup>%</sup></div><div class="stat-label">BCA final grade</div></div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <div class="stack-head">
+          <span class="eyebrow reveal">The stack</span>
+          <p class="reveal">Languages, tools and skills I work with. Hover a row to pause it.</p>
+        </div>
+        <div class="marquee" style="--speed:55s"><div class="marquee-track" data-marquee="Python,Java,Flask,SQLAlchemy,JavaScript,HTML & CSS,Bootstrap,Oracle DB,SQLite,OpenCV,Tkinter,AES / Fernet encryption,OpenAI API"></div></div>
+        <div class="marquee reverse" style="--speed:62s"><div class="marquee-track" data-marquee="Claude Code,AI Agents,Model Context Protocol,Prompt Engineering,Blockchain,Biometrics,Wireshark,SFTP,Email Encryption,Ethical Hacking,Playwright,Postman"></div></div>
+        <div class="marquee" style="--speed:58s"><div class="marquee-track" data-marquee="Security Monitoring,Security Incident Response,IT Risk Management,Compliance Auditing,IT Governance,Risk Governance,Verification & Validation,Microsoft Entra ID,Active Directory,Okta,PowerShell"></div></div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section services" id="expertise">
+      <div class="wrap">
+        <span class="eyebrow reveal">02 — Expertise</span>
+      </div>
+      <h2 class="big-line" id="bigLine" aria-label="What I can do"><span class="outline">What I</span> Can <span class="accent">do</span></h2>
+      <div class="wrap">
+        <ol class="svc-list">
+          <li class="svc reveal" data-hover>
+            <span class="svc-num">01</span>
+            <div>
+              <div class="svc-title">AI Agents &amp; Intelligent Automation</div>
+              <div class="svc-desc"><div>AI assistants and agents that do real work: generating and testing code, remembering context, and asking for approval before important changes. Built with Claude Code, MCP and prompt engineering.<div class="svc-tags"><span>Claude Code</span><span>AI Agents</span><span>MCP</span><span>Prompt Engineering</span></div></div></div>
+            </div>
+            <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </li>
+          <li class="svc reveal" data-hover>
+            <span class="svc-num">02</span>
+            <div>
+              <div class="svc-title">Cybersecurity &amp; Secure Systems</div>
+              <div class="svc-desc"><div>Encryption, biometric authentication, security monitoring, incident response and risk and compliance thinking, from my ShadowFox internship, Security+ prep and the Deloitte cyber simulation.<div class="svc-tags"><span>AES</span><span>Biometrics</span><span>Wireshark</span><span>Risk &amp; Compliance</span></div></div></div>
+            </div>
+            <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </li>
+          <li class="svc reveal" data-hover>
+            <span class="svc-num">03</span>
+            <div>
+              <div class="svc-title">Full-Stack Web Development</div>
+              <div class="svc-desc"><div>Flask apps with login, roles, ticketing, email notifications, knowledge bases and AI chatbots, from database models to a clean interface.<div class="svc-tags"><span>Flask</span><span>SQLAlchemy</span><span>Bootstrap</span><span>OpenAI API</span></div></div></div>
+            </div>
+            <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </li>
+          <li class="svc reveal" data-hover>
+            <span class="svc-num">04</span>
+            <div>
+              <div class="svc-title">Enterprise Workflow Automation</div>
+              <div class="svc-desc"><div>Self-running workflows that rebuild environments, test integrations end-to-end, repair what they can and report the results on a schedule, with no manual clicking.<div class="svc-tags"><span>Playwright</span><span>Python</span><span>PowerShell</span><span>REST APIs</span></div></div></div>
+            </div>
+            <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </li>
+          <li class="svc reveal" data-hover>
+            <span class="svc-num">05</span>
+            <div>
+              <div class="svc-title">Blockchain &amp; Emerging Tech</div>
+              <div class="svc-desc"><div>Tamper-proof audit trails and new ideas where AI, MCP and blockchain meet, such as recording every security decision so it can't be changed.<div class="svc-tags"><span>Blockchain</span><span>Audit trails</span><span>MCP</span></div></div></div>
+            </div>
+            <span class="svc-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section projects" id="projects">
+      <div class="ambient" aria-hidden="true"><i style="--x:-10%;--y:5%"></i><i style="--x:60%;--y:35%"></i><i style="--x:10%;--y:70%"></i></div>
+      <div class="wrap">
+        <div class="projects-head">
+          <div>
+            <span class="eyebrow reveal">03 — Selected work</span>
+            <h2 class="h-display reveal" style="margin-top:20px">Featured<br>Engineering</h2>
+          </div>
+          <p class="reveal">From a private AI assistant to biometric vaults and self-running automation. Every card is live, so move your cursor over it.</p>
+        </div>
+
+        <div class="pgrid">
+          <!-- 01 ATOM -->
+          <div class="pwrap span-7 reveal">
+            <article class="pcard" data-tilt data-viz="atom">
+              <canvas class="pviz" aria-hidden="true"></canvas>
+              <div class="pcard-top"><span class="pnum">01</span><span class="pstatus live">● Coming soon</span></div>
+              <div class="pglass">
+                <span class="pcat">Personal AI</span>
+                <h3 class="proj-title">ATOM <span class="accent">Assistant</span></h3>
+                <p class="pdesc">A personal AI system that runs on my own machine. It talks by voice in several languages, turns a plain-language idea into a tested working app, reviews its own code and asks before big changes. It also remembers context and keeps your data local.</p>
+                <div class="pmore"><div>
+                  <div class="proj-tags"><span>AI Agents</span><span>Voice</span><span>Code generation</span><span>Local-first</span><span>Memory</span></div>
+                </div></div>
+              </div>
+            </article>
+          </div>
+          <!-- 02 CONSCIENCE -->
+          <div class="pwrap span-5 reveal" style="--d:.08s">
+            <article class="pcard" data-tilt data-viz="chain">
+              <canvas class="pviz" aria-hidden="true"></canvas>
+              <div class="pcard-top"><span class="pnum">02</span><span class="pstatus live">● In development</span></div>
+              <div class="pglass">
+                <span class="pcat">Cybersecurity · AI · Blockchain</span>
+                <h3 class="proj-title">CONS<span class="accent">CIENCE</span></h3>
+                <p class="pdesc">A security platform where AI agents decide on access using real-time context (user, device, behaviour) shared over MCP. Every decision is stored on a blockchain so it can't be changed later, and a dashboard shows each one.</p>
+                <div class="pmore"><div>
+                  <div class="proj-tags"><span>MCP</span><span>AI Agents</span><span>Blockchain</span><span>APIs</span></div>
+                  <a class="proj-link" href="https://github.com/JayeshSawlani/CONSCIENCE-security-platform" target="_blank" rel="noopener">View on GitHub ↗</a>
+                </div></div>
+              </div>
+            </article>
+          </div>
+          <!-- 03 RedBox -->
+          <div class="pwrap span-5 reveal">
+            <article class="pcard" data-tilt data-viz="vault">
+              <canvas class="pviz" aria-hidden="true"></canvas>
+              <div class="pcard-top"><span class="pnum">03</span><span class="pstatus">Python</span></div>
+              <div class="pglass">
+                <span class="pcat">Security · Biometrics</span>
+                <h3 class="proj-title">RedBox <span class="accent">Vault</span></h3>
+                <p class="pdesc">A vault for sensitive files. Files are AES-encrypted, and opening the vault needs both your face (webcam) and your voice. Too many failed attempts and the encrypted files are permanently deleted.</p>
+                <div class="pmore"><div>
+                  <div class="proj-tags"><span>Python</span><span>OpenCV</span><span>face_recognition</span><span>Resemblyzer</span><span>Tkinter</span></div>
+                  <a class="proj-link" href="https://github.com/JayeshSawlani/RedBox-Secure-Vault" target="_blank" rel="noopener">View on GitHub ↗</a>
+                </div></div>
+              </div>
+            </article>
+          </div>
+          <!-- 04 Customer Success Portal -->
+          <div class="pwrap span-7 reveal" style="--d:.08s">
+            <article class="pcard" data-tilt data-viz="portal">
+              <canvas class="pviz" aria-hidden="true"></canvas>
+              <div class="pcard-top"><span class="pnum">04</span><span class="pstatus">Flask</span></div>
+              <div class="pglass">
+                <span class="pcat">Full-stack · AI chatbot</span>
+                <h3 class="proj-title">Customer Success <span class="accent">Portal</span></h3>
+                <p class="pdesc">A full-stack support app with login, admin and user roles, ticket tracking with comments, email alerts, a self-service knowledge base, CSV export and an OpenAI-powered chatbot that helps users.</p>
+                <div class="pmore"><div>
+                  <div class="proj-tags"><span>Flask</span><span>SQLAlchemy</span><span>Flask-Login</span><span>Flask-Mail</span><span>OpenAI API</span></div>
+                  <a class="proj-link" href="https://github.com/JayeshSawlani/Customer-Success-Portal" target="_blank" rel="noopener">View on GitHub ↗</a>
+                </div></div>
+              </div>
+            </article>
+          </div>
+          <!-- 05 Automation -->
+          <div class="pwrap span-7 reveal">
+            <article class="pcard" data-tilt data-viz="flow">
+              <canvas class="pviz" aria-hidden="true"></canvas>
+              <div class="pcard-top"><span class="pnum">05</span><span class="pstatus live">● Runs daily</span></div>
+              <div class="pglass">
+                <span class="pcat">Enterprise automation</span>
+                <h3 class="proj-title">Workflow <span class="accent">Automation</span></h3>
+                <p class="pdesc">Self-running workflows for complex enterprise environments. One command rebuilds whole environments in parallel, runs end-to-end integration tests, checks results against a known-good baseline, repairs what it can and sends a clear report. It runs every morning on a schedule without anyone watching.</p>
+                <div class="pmore"><div>
+                  <div class="proj-tags"><span>Python</span><span>Playwright</span><span>PowerShell</span><span>REST APIs</span><span>Scheduling</span><span>Self-healing</span></div>
+                </div></div>
+              </div>
+            </article>
+          </div>
+          <!-- 06 Attendance -->
+          <div class="pwrap span-5 reveal" style="--d:.08s">
+            <article class="pcard" data-tilt data-viz="attend">
+              <canvas class="pviz" aria-hidden="true"></canvas>
+              <div class="pcard-top"><span class="pnum">06</span><span class="pstatus">Java</span></div>
+              <div class="pglass">
+                <span class="pcat">Desktop app · Team project</span>
+                <h3 class="proj-title">Real-Time <span class="accent">Attendance</span></h3>
+                <p class="pdesc">A college attendance system with faculty login and student management. Attendance is marked live, students get present or absent emails, and reports export to Excel. It uses Oracle over JDBC.</p>
+                <div class="pmore"><div>
+                  <div class="proj-tags"><span>Java</span><span>Swing / AWT</span><span>Oracle DB</span><span>JavaMail</span></div>
+                  <a class="proj-link" href="https://github.com/JayeshSawlani/Mini-Project" target="_blank" rel="noopener">View on GitHub ↗</a>
+                </div></div>
+              </div>
+            </article>
+          </div>
+          <!-- GitHub -->
+          <div class="pwrap span-12 reveal">
+            <a class="pcard pcard-cta" data-tilt data-viz="commits" href="https://github.com/JayeshSawlani" target="_blank" rel="noopener">
+              <canvas class="pviz" aria-hidden="true"></canvas>
+              <div class="cta-inner">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+                <div>
+                  <span class="pcat">More on GitHub</span>
+                  <h3 class="proj-title">See all <span class="accent">repositories</span></h3>
+                </div>
+                <span class="cta-arrow">github.com/JayeshSawlani ↗</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section class="section journey" id="journey">
+      <div class="ambient" aria-hidden="true"><i style="--x:65%;--y:10%"></i><i style="--x:-10%;--y:60%"></i></div>
+      <div class="wrap">
+        <span class="eyebrow reveal">04 — Journey</span>
+        <h2 class="h-display reveal" style="margin-top:20px">Experience <em>&amp;</em><br>Education</h2>
+
+        <div class="journey-grid">
+          <div>
+            <h3 class="col-title reveal">Experience</h3>
+            <ol class="timeline">
+              <li class="tl reveal" data-hover>
+                <span class="tl-date">Nov 2025 — Present</span>
+                <h4>Associate Demo Lab Engineer</h4>
+                <div class="tl-org">Aquera · Bengaluru · On-site</div>
+                <p>Joined as a Demo Lab Intern. I design and run automation that keeps complex demo environments ready on their own, with self-running resets, end-to-end integration testing and clear health reporting.</p>
+                <span class="badge">★ Aquera Stars — Special Appreciation</span>
+              </li>
+              <li class="tl reveal" data-hover>
+                <span class="tl-date">Jun 2025 — Nov 2025</span>
+                <h4>Cyber Security Intern</h4>
+                <div class="tl-org">ShadowFox · Remote</div>
+                <p>Hands-on work in cybersecurity and information security: security monitoring, threat and vulnerability analysis, and secure-system practice.</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="col-title reveal">Education</h3>
+            <ol class="timeline">
+              <li class="tl reveal" data-hover>
+                <span class="tl-date">2024 — Present</span>
+                <h4>Master of Computer Applications</h4>
+                <div class="tl-org">Jain (Deemed-to-be University)</div>
+              </li>
+              <li class="tl reveal" data-hover>
+                <span class="tl-date">Oct 2021 — Aug 2024</span>
+                <h4>Bachelor of Computer Applications</h4>
+                <div class="tl-org">Lachoo Memorial College of Science &amp; Technology · Grade 83%</div>
+              </li>
+              <li class="tl reveal" data-hover>
+                <span class="tl-date">2019 — 2021</span>
+                <h4>Class 12 — Accounting &amp; Computer Science</h4>
+                <div class="tl-org">Varun Public Sr. Sec. School</div>
+              </li>
+            </ol>
+          </div>
+        </div>
+
+        <h3 class="col-title reveal" style="margin-top:clamp(60px,8vw,100px)">Licenses &amp; certifications</h3>
+        <div class="certs">
+          <div class="cert reveal" data-hover><span class="cert-issuer">Anthropic</span><h4>Claude Academy: Claude Code in Action</h4><span class="cert-date">Nov 2026</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">SkillUp EdTech · IBM</span><h4>IBM Java Developer</h4><span class="cert-date">Aug 2025</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">Coursera</span><h4>Introduction to HTML, CSS &amp; JavaScript</h4><span class="cert-date">Jul 2025</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">Forage</span><h4>Deloitte Australia — Cyber Job Simulation</h4><span class="cert-date">Jun 2025</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">CompTIA</span><h4>Security+ (SY0-701) Certification Prep</h4><span class="cert-date">Course completed</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">Jain Group of Institutes</span><h4>Foundation in Cloud Computing</h4><span class="cert-date">Feb 2025</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">Jain Group · Coursera</span><h4>Ethical Hacking Fundamentals</h4><span class="cert-date">2024 – 2025</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">Coursera</span><h4>Fundamentals of Network Communication</h4><span class="cert-date">Oct 2024</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">Coursera</span><h4>High-Performance &amp; Parallel Computing</h4><span class="cert-date">Oct 2024</span></div>
+          <div class="cert reveal" data-hover><span class="cert-issuer">VIT Chennai · SCOPE</span><h4>SAP for Beginners — Workshop</h4><span class="cert-date">Oct 2025</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PLAY ================= -->
+    <section class="section play" id="play">
+      <div class="ambient" aria-hidden="true"><i style="--x:20%;--y:20%"></i></div>
+      <div class="wrap">
+        <div class="play-head">
+          <span class="eyebrow reveal">05 — Interactive arcade showcase</span>
+          <h2 class="h-display reveal">Break it if you can</h2>
+          <p class="reveal">Knock the banner down. Use your mouse, finger or ← → keys to move the paddle. Click or press Space to launch.</p>
+        </div>
+        <div class="game-shell reveal">
+          <div class="game-bar">
+            <span class="label">Destructible 5×7 bitmap font matrix</span>
+            <div class="right">
+              <span>Score <b id="gScore" style="color:#fff">0</b></span>
+              <span>Balls<span class="balls" id="gBalls"><i></i><i></i><i></i></span></span>
+              <button class="game-reset" id="gReset" type="button">↻ Reset</button>
+            </div>
+          </div>
+          <div class="game-frame"><canvas id="game" tabindex="0" aria-label="Breakout game. Move with arrow keys, launch with space."></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="ambient" aria-hidden="true"><i style="--x:50%;--y:-20%"></i><i style="--x:-20%;--y:40%"></i></div>
+      <div class="wrap contact-grid">
+        <div>
+          <span class="pill reveal"><i></i>Open to AI, security &amp; automation work</span>
+          <h2 class="h-display reveal">Let's build<br><em>intelligent,</em><br>secure systems.</h2>
+          <p class="contact-copy reveal">Have an idea for an AI tool, a security problem or a process that should run itself? I'm always happy to talk, build and learn something new.</p>
+          <div class="btns reveal">
+            <a class="btn primary" data-email-link href="#">Say hello <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn" href="https://www.linkedin.com/in/jayesh-sawlani-1493b6211" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/JayeshSawlani" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="info-card reveal" style="--d:.15s">
+          <div class="info-row"><div><small>Email</small><a data-email-link data-email-text href="#"></a></div><button class="copy-btn" type="button" data-copy-email>Copy</button></div>
+          <div class="info-row"><div><small>Role</small><span>Associate Demo Lab Engineer · Aquera</span></div></div>
+          <div class="info-row"><div><small>Location</small><span>Bengaluru, Karnataka, India · IST</span></div></div>
+          <div class="info-row"><div><small>Focus</small><span>AI agents · Cybersecurity · Automation</span></div></div>
+          <div class="info-row" id="socialRow"><div><small>Elsewhere</small><div class="socials" id="socials"></div></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Jayesh Sawlani</span>
+    <span>Built with Three.js · hand-coded</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="game.js"></script>
+  <script src="viz.js"></script>
+  <!-- your particle portrait (made by make_portrait.command); missing file = no portrait -->
+  <script src="assets/portrait.js" onerror="void 0"></script>
+  <!-- 3D font for the opening (Outfit ExtraBold, converted for Three.js) -->
+  <script src="assets/hero-font.js"></script>
+
+  <!-- ===== Three.js scene: intro (JAYESH → PORTFOLIO split-flap) + particle portrait hero ===== -->
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+  } }
+  </script>
+  <script type="module">
+  import * as THREE from 'three';
+  import { FontLoader } from 'three/addons/loaders/FontLoader.js';
+  import { TextGeometry } from 'three/addons/geometries/TextGeometry.js';
+  import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+  const FONT_URL = 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/fonts/helvetiker_bold.typeface.json';
+  const FONT_TEST = new URLSearchParams(location.search).get('font');   // e.g. ?font=syne-800 (needs http)
+  const loadFont = () => FONT_TEST ? new FontLoader().loadAsync(`assets/fonts/${FONT_TEST}.typeface.json`)
+    : window.HERO_FONT ? Promise.resolve(new FontLoader().parse(window.HERO_FONT)) : new FontLoader().loadAsync(FONT_URL);
+  const NAME = 'Jayesh Sawlani';
+  const WORD = 'PORTFOLIO';
+  let NAME_SIZE = 1.15;            // re-computed at load so the full name fits the screen
+  const root = document.documentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fire = (n) => window.dispatchEvent(new Event(n));
+
+  let introDone = false, uiShown = false, subShown = false;
+  function showUI() { if (!uiShown) { uiShown = true; root.classList.add('intro-ui'); } }
+  function showSub() { if (!subShown) { subShown = true; root.classList.add('intro-sub'); } }
+  function finishIntro() { showSub(); showUI(); if (!introDone) { introDone = true; root.classList.add('intro-done'); fire('intro:done'); } }
+  function fail(err) { console.warn('[hero] WebGL unavailable, using fallback', err); root.classList.add('no-webgl'); finishIntro(); }
+
+  // ---------- opening timeline (seconds) — modelled on the reference video ----------
+  //  0.3  spotlight                 0.4–1.55  chrome ball drops in and bounces
+  //  1.6  a bar grows above it → "!"          2.0  the "!" wobbles / tips
+  //  2.45 the "!" spins and turns into J      2.6–3.9  ball rolls right, A Y E S H flip up as it passes
+  //  4.7  letters swap one by one → PORTFOLIO (PAYESH, POYESH, PORESH …)
+  //  6.0  subtitle   6.2  word slides down   6.4  static noise fills the screen   7.0  noise gathers into the portrait
+  //  7.8  nav        8.4  done
+  const T = { drop: 0.4, land: 1.55, bar: 1.6, tilt: 2.0, spin: 2.45, spinEnd: 2.95, roll: 2.6, rollEnd: 3.9,
+              swap: 4.7, swapGap: 0.12, swapDur: 0.24, sub: 6.5, down: 6.7, noise: 6.9, gather: 7.5, ui: 8.3, end: 8.9 };
+  const clamp01 = (v) => Math.min(1, Math.max(0, v));
+  const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+  const easeInOut = (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  const easeBack = (t) => { const c1 = 1.7, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); };
+  const bounce = (x) => { const n = 7.5625, d = 2.75;
+    if (x < 1 / d) return n * x * x; if (x < 2 / d) return n * (x -= 1.5 / d) * x + .75;
+    if (x < 2.5 / d) return n * (x -= 2.25 / d) * x + .9375; return n * (x -= 2.625 / d) * x + .984375; };
+  const lerp = (a, b, t) => a + (b - a) * t;
+
+  try { init(); } catch (e) { fail(e); }
+
+  function init() {
+    const canvas = document.getElementById('webgl');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.setSize(innerWidth, innerHeight, false);
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x050507);
+    const camera = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.1, 200);
+
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+    const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(-3, 4, 6); scene.add(key);
+    const redLight = new THREE.PointLight(0xff2d2d, 0, 14, 1.6); redLight.position.set(0, -1.2, 2.6); scene.add(redLight);
+
+    // ---------- soft light sprites ----------
+    function glowTex(inner) {
+      const c = document.createElement('canvas'); c.width = c.height = 256;
+      const g = c.getContext('2d'); const grd = g.createRadialGradient(128, 128, 0, 128, 128, 128);
+      grd.addColorStop(0, `rgba(255,255,255,${inner})`); grd.addColorStop(.12, 'rgba(235,238,255,.55)');
+      grd.addColorStop(.4, 'rgba(160,170,210,.14)'); grd.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = grd; g.fillRect(0, 0, 256, 256);
+      return new THREE.CanvasTexture(c);
+    }
+    const sprite = (inner) => new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex(inner), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0 }));
+    const spot = sprite(0.35); spot.position.set(0, 0, -2); scene.add(spot);        // the dim spotlight on the "floor"
+    const ballGlow = sprite(1); scene.add(ballGlow);                                  // halo that follows the ball
+
+    // ---------- chrome material: studio reflection map ----------
+    function chromeEnv() {
+      const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const x = c.getContext('2d');
+      const g = x.createLinearGradient(0, 0, 0, 512);
+      g.addColorStop(0, '#ffffff'); g.addColorStop(0.3, '#e4e6ee'); g.addColorStop(0.44, '#7c7e89');
+      g.addColorStop(0.5, '#08080b'); g.addColorStop(0.6, '#16161b'); g.addColorStop(0.74, '#a9abb5');
+      g.addColorStop(0.8, '#2b2c32'); g.addColorStop(1, '#0c0c0f');
+      x.fillStyle = g; x.fillRect(0, 0, 1024, 512);
+      x.fillStyle = 'rgba(255,255,255,0.95)';
+      [[90, 70, 120, 150], [430, 40, 160, 110], [760, 90, 90, 170]].forEach(([a, b, w, h]) => x.fillRect(a, b, w, h));
+      x.fillStyle = 'rgba(255,60,60,0.55)'; x.fillRect(600, 360, 220, 18);
+      const tex = new THREE.CanvasTexture(c); tex.mapping = THREE.EquirectangularReflectionMapping; tex.colorSpace = THREE.SRGBColorSpace;
+      return pmrem.fromEquirectangular(tex).texture;
+    }
+    const chrome = new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 1, roughness: 0.1, envMap: chromeEnv(), envMapIntensity: 1.25, transparent: true });
+
+    const state = {
+      t: 0, capRatio: 0.72, fitDist: 20, tan: 0.315, visH: 6, visW: 10, wordY: 0, mouse: new THREE.Vector2(0, 0), mouseSm: new THREE.Vector2(0, 0),
+      pointerIn: false, scroll: 0, hovered: null, name: null, port: null, font: null,
+      mouseWorld: new THREE.Vector3(999, 999, 0),
+    };
+
+    function makeWord(text, size, mat) {
+      const group = new THREE.Group(); const letters = []; const font = state.font;
+      const res = font.data.resolution; const spacing = size * 0.05; let x = 0;
+      for (const ch of text) {
+        const glyph = font.data.glyphs[ch]; const adv = glyph ? (glyph.ha / res) * size : size * 0.5;
+        if (ch === ' ') { x += adv + spacing; continue; }
+        const geo = new TextGeometry(ch, { font, size, height: size * 0.26, depth: size * 0.26, curveSegments: 10,
+          bevelEnabled: true, bevelThickness: size * 0.035, bevelSize: size * 0.022, bevelSegments: 5 });
+        geo.computeBoundingBox(); const bb = geo.boundingBox;
+        const c = new THREE.Vector3(); bb.getCenter(c); geo.translate(-c.x, -c.y, -c.z);
+        const m = new THREE.Mesh(geo, mat);
+        m.userData = { home: new THREE.Vector3(x + c.x, c.y, 0), hover: 0, hoverT: 0, idx: letters.length, h: bb.max.y - bb.min.y };
+        group.add(m); letters.push(m);
+        x += adv + spacing;
+      }
+      const width = x - spacing, capH = size * state.capRatio;
+      letters.forEach((m) => { m.userData.home.x -= width / 2; m.userData.home.y -= capH / 2; m.position.copy(m.userData.home); });
+      group.userData = { width, letters, capH };
+      return group;
+    }
+
+    // ---------- the "!" : chrome ball + bar ----------
+    const ballR = 0.17;
+    const ball = new THREE.Mesh(new THREE.SphereGeometry(ballR, 40, 24), chrome.clone());
+    const bar = new THREE.Mesh(new THREE.CapsuleGeometry(0.11, 0.42, 8, 20), chrome.clone());
+    const excl = new THREE.Group(); excl.add(bar); scene.add(excl, ball);
+    ball.visible = false; excl.visible = false;
+
+    // ---------- particles ----------
+    let particles = null;
+    function buildParticles(points) {
+      const n = points.length;
+      const pos = new Float32Array(n * 3), aSize = new Float32Array(n), aAlpha = new Float32Array(n), aRed = new Float32Array(n);
+      const norm = new Float32Array(n * 3), home = new Float32Array(n * 3), noise = new Float32Array(n * 3), dir = new Float32Array(n * 3), kind = new Uint8Array(n);
+      const { visW, visH } = state;
+      for (let i = 0; i < n; i++) {
+        const p = points[i], i3 = i * 3;
+        norm[i3] = p.x; norm[i3 + 1] = p.y; norm[i3 + 2] = p.z; kind[i] = p.dust ? 1 : 0;
+        // static "TV noise" start: points fill the whole screen
+        noise[i3] = (Math.random() - .5) * visW * 1.1; noise[i3 + 1] = (Math.random() - .5) * visH * 1.05; noise[i3 + 2] = -1.2 + (Math.random() - .5) * 1.5;
+        pos[i3] = noise[i3]; pos[i3 + 1] = noise[i3 + 1]; pos[i3 + 2] = noise[i3 + 2];
+        const du = Math.random() * Math.PI * 2, dv = Math.acos(2 * Math.random() - 1);
+        dir[i3] = Math.sin(dv) * Math.cos(du); dir[i3 + 1] = Math.sin(dv) * Math.sin(du) * 0.8 + 0.25; dir[i3 + 2] = Math.cos(dv);
+        aSize[i] = p.s; aAlpha[i] = p.a; aRed[i] = !p.dust && Math.random() < 0.008 ? 1 : 0;
+      }
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute('position', new THREE.BufferAttribute(pos, 3).setUsage(THREE.DynamicDrawUsage));
+      geo.setAttribute('aSize', new THREE.BufferAttribute(aSize, 1));
+      geo.setAttribute('aAlpha', new THREE.BufferAttribute(aAlpha, 1));
+      geo.setAttribute('aRed', new THREE.BufferAttribute(aRed, 1));
+      const mat = new THREE.ShaderMaterial({
+        transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+        uniforms: { uPR: { value: renderer.getPixelRatio() }, uOpacity: { value: 0 }, uScale: { value: 1 } },
+        vertexShader: `
+          attribute float aSize; attribute float aAlpha; attribute float aRed;
+          uniform float uPR; uniform float uScale; varying float vA; varying float vR;
+          void main(){ vec4 mv = modelViewMatrix * vec4(position,1.0); gl_Position = projectionMatrix * mv;
+            gl_PointSize = aSize * uPR * uScale * (34.0 / -mv.z); vA = aAlpha; vR = aRed; }`,
+        fragmentShader: `
+          uniform float uOpacity; varying float vA; varying float vR;
+          void main(){ float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard;
+            float a = smoothstep(0.5, 0.15, d) * vA * uOpacity;
+            vec3 c = mix(vec3(0.95,0.95,1.0), vec3(1.0,0.2,0.2), vR); gl_FragColor = vec4(c, a); }`,
+      });
+      const pts = new THREE.Points(geo, mat); pts.frustumCulled = false; scene.add(pts);
+      particles = { pts, n, pos, norm, home, noise, dir, kind, aspect: points.aspect || 1, rows: points.rows || 200 };
+      placeParticles();
+    }
+
+    // portrait like the reference: fills the screen height, head up top, PORTFOLIO across the chest
+    function placeParticles() {
+      if (!particles) return;
+      const P = particles, { visH, visW } = state;
+      const heightLimited = visH * 0.95 <= (visW * 0.95) / P.aspect;
+      const H = heightLimited ? visH * 0.95 : Math.min(visH * 0.78, (visW * 1.3) / P.aspect);
+      const bottom = heightLimited ? -visH * 0.5 : state.wordY * 1.12 - H * 0.32;
+      const cy = bottom + H * 0.5;
+      for (let i = 0; i < P.n; i++) {
+        const i3 = i * 3;
+        if (P.kind[i]) { P.home[i3] = P.norm[i3] * visW * 1.2; P.home[i3 + 1] = P.norm[i3 + 1] * visH * 1.2; P.home[i3 + 2] = P.norm[i3 + 2]; }
+        else { P.home[i3] = P.norm[i3] * H; P.home[i3 + 1] = P.norm[i3 + 1] * H + cy; P.home[i3 + 2] = P.norm[i3 + 2]; }
+      }
+      const spacingPx = (H / visH) * innerHeight / P.rows;          // on-screen gap between portrait dots
+      P.pts.material.uniforms.uScale.value = Math.max(0.8, Math.min(1.6, spacingPx / (innerWidth < 700 ? 2.4 : 3.2)));
+    }
+
+    function dust(out, count) {
+      for (let i = 0; i < count; i++) out.push({ x: Math.random() - .5, y: Math.random() - .5, z: -Math.random() * 6 - 1.5, s: 0.4 + Math.random() * 0.8, a: 0.1 + Math.random() * 0.3, dust: true });
+      return out;
+    }
+
+    // dotted, high-contrast portrait from window.PORTRAIT_SRC (data: URI, so it works from file:// too)
+    function portraitFormation(img) {
+      const cols = innerWidth < 700 ? 130 : 230;
+      const rows = Math.round(cols * img.height / img.width);
+      const c = document.createElement('canvas'); c.width = cols; c.height = rows;
+      const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0, cols, rows);
+      const d = x.getImageData(0, 0, cols, rows).data;
+      const N = cols * rows, lum = new Float32Array(N), al = new Float32Array(N);
+      const hist = [];
+      for (let i = 0; i < N; i++) {
+        const k = i * 4; al[i] = d[k + 3] / 255;
+        lum[i] = (0.299 * d[k] + 0.587 * d[k + 1] + 0.114 * d[k + 2]) / 255;
+        if (al[i] > 0.5 && i < N * 0.5) hist.push(lum[i]);   // head & face only — the white shirt shouldn't set the levels
+      }
+      hist.sort((a, b) => a - b);
+      const lo = hist[Math.floor(hist.length * 0.06)] ?? 0, hi = hist[Math.floor(hist.length * 0.9)] ?? 1, span = Math.max(0.15, hi - lo);
+      const out = []; out.aspect = cols / rows; out.rows = rows;
+      const isBg = (j) => al[j] < 0.35;
+      for (let yy = 0; yy < rows; yy++) for (let xx = 0; xx < cols; xx++) {
+        const i = yy * cols + xx; if (isBg(i)) continue;
+        let b = clamp01((lum[i] - lo) / span);
+        b = Math.pow(b, 0.8); b = b * b * (3 - 2 * b);              // lift mids, then s-curve → punchy black & white
+        const edge = (xx > 0 && isBg(i - 1)) || (xx < cols - 1 && isBg(i + 1)) || (yy > 0 && isBg(i - cols));
+        if (edge) b = Math.max(b, 0.75);                             // rim light around the silhouette
+        if (b < 0.08 || Math.random() > 0.12 + b) continue;
+        out.push({ x: (xx / cols - 0.5) * out.aspect + (Math.random() - .5) * 0.003, y: 0.5 - yy / rows, z: -1.4 + b * 0.4, s: 0.5 + b * 1.3, a: 0.12 + b * 0.88 });
+      }
+      return dust(out, 900);
+    }
+
+    function loadPortrait() {
+      return new Promise((resolve) => {
+        const src = window.PORTRAIT_SRC; if (!src) return resolve(null);
+        const img = new Image(); img.onload = () => resolve(img); img.onerror = () => resolve(null); img.src = src;
+      });
+    }
+
+    // ---------- layout ----------
+    function fit() {
+      const w = innerWidth, h = innerHeight; camera.aspect = w / h; camera.updateProjectionMatrix();
+      renderer.setSize(w, h, false);
+      const tan = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)); state.tan = tan;
+      const wordW = state.port ? state.port.userData.width : 6.6;
+      const frac = w < 700 ? 0.8 : 0.66;
+      state.fitDist = Math.max(wordW / (frac * 2 * tan * camera.aspect), 9);
+      state.visH = 2 * (state.fitDist + 1.2) * tan; state.visW = state.visH * camera.aspect;
+      // final resting place of PORTFOLIO: lower third of the screen (like the reference)
+      state.wordY = -state.fitDist * tan * (w < 700 ? 0.3 : 0.42);
+      placeParticles();
+    }
+    addEventListener('resize', fit);
+
+    // ---------- input ----------
+    const raycaster = new THREE.Raycaster(); const plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 1.2);
+    addEventListener('pointermove', (e) => {
+      state.mouse.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); state.pointerIn = true;
+    }, { passive: true });
+    document.addEventListener('pointerleave', () => { state.pointerIn = false; });
+    addEventListener('scroll', () => { state.scroll = scrollY / innerHeight; }, { passive: true });
+
+    function skip() { if (!introDone && state.t < T.end - 0.5) state.t = Math.max(state.t, T.end - 0.5); }
+    document.getElementById('skipIntro').addEventListener('click', skip);
+    addEventListener('keydown', (e) => { if (!introDone && (e.key === 'Enter' || e.key === 'Escape' || e.key === ' ')) skip(); });
+    addEventListener('wheel', () => { if (!introDone) skip(); }, { passive: true });
+    addEventListener('touchmove', () => { if (!introDone) skip(); }, { passive: true });
+
+    // ---------- load ----------
+    let rollFrom = 0, rollTo = 1, ground = 0;
+    Promise.all([loadFont(), loadPortrait()]).then(([f, img]) => {
+      state.font = f;
+      const hGeo = new TextGeometry('H', { font: f, size: 1, height: 0.01, depth: 0.01, curveSegments: 2 });
+      hGeo.computeBoundingBox(); state.capRatio = hGeo.boundingBox.max.y - hGeo.boundingBox.min.y; hGeo.dispose();
+      state.port = makeWord(WORD, 1, chrome.clone());
+      // size the full name so it's a little wider than PORTFOLIO, never wider than the screen allows
+      const probe = makeWord(NAME, 1, chrome);
+      NAME_SIZE = Math.min(1.15, (state.port.userData.width * (innerWidth < 700 ? 1.06 : 1.22)) / probe.userData.width);
+      probe.traverse((o) => o.geometry && o.geometry.dispose());
+      state.name = makeWord(NAME, NAME_SIZE, chrome.clone());
+      scene.add(state.name, state.port);
+      const nl = state.name.userData.letters, pl = state.port.userData.letters;
+      pl.forEach((m, i) => { m.userData.src = (nl[i] ? nl[i].userData.home : m.userData.home).clone(); m.scale.setScalar(0.0001); });
+      // extra name letters (Jayesh Sawlani is longer than PORTFOLIO) glide to the end and flip away
+      nl.forEach((m, i) => { m.userData.dst = (pl[i] || pl[pl.length - 1]).userData.home.clone(); m.scale.setScalar(0.0001); });
+      // the "!" stands where J will be; the ball then rolls to the right past the other letters
+      ground = -state.name.userData.capH / 2;
+      rollFrom = nl[0].userData.home.x; rollTo = nl[nl.length - 1].userData.home.x + 0.9;
+      nl.forEach((m, i) => { m.userData.rise = i === 0 ? T.spin : T.roll + (T.rollEnd - T.roll) * clamp01((m.userData.home.x - 0.3 - rollFrom) / (rollTo - rollFrom)); });
+      excl.position.set(rollFrom, ground, 0);
+      bar.position.set(0, ballR * 2 + 0.12 + 0.32, 0);
+      fit();
+      buildParticles(img ? portraitFormation(img) : dust([], 2200));
+      if (reduce) state.t = T.end;
+      start();
+    }).catch(fail);
+
+    // ---------- loop ----------
+    const clock = new THREE.Clock(); let visible = true;
+    const subEl = document.getElementById('heroSub');
+    const v3 = new THREE.Vector3(), tmp = new THREE.Vector3();
+    function start() { clock.start(); renderer.setAnimationLoop(frame); }
+
+    function frame() {
+      const raw = clock.getDelta(), dt = Math.min(raw, 0.05); const time = clock.elapsedTime;
+      if (!introDone) state.t += Math.min(raw, 0.25);
+      const t = state.t;
+      const s = clamp01(state.scroll / 1.15);
+
+      const shouldShow = state.scroll < 1.35;
+      if (shouldShow !== visible) { visible = shouldShow; canvas.style.visibility = visible ? 'visible' : 'hidden'; }
+      if (!visible && introDone) return;
+
+      state.mouseSm.lerp(state.pointerIn && introDone ? state.mouse : v3.set(0, 0, 0), 0.06);
+      camera.position.x = state.mouseSm.x * 0.5;
+      camera.position.y = state.mouseSm.y * 0.3 + s * 1.5;
+      camera.position.z = state.fitDist * (0.93 + 0.07 * easeInOut(clamp01(t / T.end))) + s * 3;
+      camera.lookAt(0, s * 1.2, 0);
+
+      // ---- spotlight ----
+      const spotO = clamp01((t - 0.2) / 0.8) * (1 - clamp01((t - T.noise) / 0.8));
+      spot.material.opacity = spotO * 0.9; spot.scale.setScalar(9);
+
+      // ---- ball: drop + bounce, then roll right ----
+      let bx = rollFrom, by = ground + ballR, bs = 1;
+      if (t < T.land) { const p = clamp01((t - T.drop) / (T.land - T.drop)); by = lerp(ground + ballR + 4, ground + ballR, bounce(p)); }
+      if (t >= T.roll) {
+        const p = clamp01((t - T.roll) / (T.rollEnd - T.roll)); bx = lerp(rollFrom, rollTo, p);
+        if (t > T.rollEnd) { const q = clamp01((t - T.rollEnd) / 0.35); by += Math.sin(q * Math.PI) * 0.5; bs = 1 - q; }
+      }
+      ball.visible = t > T.drop && bs > 0.01;
+      ball.position.set(bx, by, 0); ball.rotation.z = -(bx - rollFrom) / ballR; ball.scale.setScalar(Math.max(0.0001, bs));
+      ballGlow.position.set(bx, by, -0.4); ballGlow.scale.setScalar(1.1 + Math.sin(time * 7) * 0.06);
+      ballGlow.material.opacity = (t > T.drop ? 0.7 : 0) * bs;
+      spot.position.x = lerp(spot.position.x, t < T.rollEnd ? bx * 0.6 : 0, 0.05);
+
+      // ---- "!": bar grows above the ball, wobbles, spins into J ----
+      const barP = easeBack(clamp01((t - T.bar) / 0.35));
+      const tilt = Math.sin(clamp01((t - T.tilt) / (T.spin - T.tilt)) * Math.PI) * -0.5;
+      const spinP = easeInOut(clamp01((t - T.spin) / (T.spinEnd - T.spin)));
+      const spin = spinP * Math.PI;
+      excl.visible = t > T.bar && spin < Math.PI / 2;
+      bar.scale.set(1, Math.max(0.0001, barP), 1);
+      excl.rotation.set(0, spin, tilt);
+
+      // ---- JAYESH: J comes out of the spin, A Y E S H flip up as the ball passes, then swap → PORTFOLIO ----
+      const nl = state.name.userData.letters, pl = state.port.userData.letters;
+      const SWAPS = Math.max(WORD.length, state.name.userData.letters.length);
+      const slide = easeInOut(clamp01((t - T.swap) / (SWAPS * T.swapGap + 0.25)));
+      const shrink = 1 + (1 / NAME_SIZE - 1) * slide;
+      const down = easeInOut(clamp01((t - T.down) / 1.0));
+      const wordY = state.wordY * down;
+      nl.forEach((m, i) => {
+        const u = m.userData;
+        let rx = 0, ry = 0, sc = 1, py = 0;
+        if (i === 0) {                         // J: second half of the "!" spin
+          if (spin < Math.PI / 2) sc = 0.0001; else { ry = spin - Math.PI; rx = 0; }
+        } else {                               // others: stand up from the floor
+          const p = clamp01((t - u.rise) / 0.45), e = easeBack(p);
+          if (p <= 0) sc = 0.0001; else { rx = -(1 - e) * Math.PI * 0.5; py = -(1 - Math.min(e, 1)) * u.h * 0.5; }
+        }
+        const outP = easeInOut(clamp01((t - T.swap - i * T.swapGap) / T.swapDur));
+        if (outP >= 1) sc = 0.0001;
+        tmp.lerpVectors(u.home, u.dst, slide);
+        m.position.set(tmp.x, tmp.y + py + wordY, 0);
+        m.rotation.set(rx, ry + outP * Math.PI * 0.5, 0);
+        m.scale.setScalar(sc < 0.001 ? 0.0001 : shrink);
+      });
+      state.name.visible = t < T.swap + SWAPS * T.swapGap + 0.6;
+
+      const portOpacity = 1 - clamp01((s - 0.15) / 0.6);
+      pl[0].material.opacity = portOpacity;
+      state.port.visible = portOpacity > 0.01;
+
+      let hovered = null;
+      if (introDone && state.pointerIn && state.port.visible) {
+        raycaster.setFromCamera(state.mouse, camera);
+        const hit = raycaster.intersectObjects(pl, false)[0];
+        hovered = hit ? hit.object : null;
+      }
+      if (hovered !== state.hovered) { state.hovered = hovered; root.classList.toggle('cursor-3d', !!hovered); }
+
+      pl.forEach((m, i) => {
+        const u = m.userData;
+        const p = clamp01((t - T.swap - i * T.swapGap - T.swapDur * 0.9) / 0.3), e = easeOut(p);
+        u.hover += ((m === hovered ? 1 : 0) - u.hover) * 0.12;
+        if (m === hovered) u.hoverT += dt; else u.hoverT *= 0.9;
+        const float = introDone ? Math.sin(time * 1.1 + u.idx * 0.6) * 0.03 : 0;
+        tmp.lerpVectors(u.src, u.home, slide);
+        m.position.set(tmp.x, tmp.y + float + u.hover * 0.22, u.hover * 0.55);
+        m.rotation.set(u.hover * -0.15, -(1 - e) * Math.PI * 0.5 + Math.sin(u.hoverT * 6) * 0.25 * u.hover, 0);
+        m.scale.setScalar(p <= 0 ? 0.0001 : 1 + u.hover * 0.1);
+      });
+      state.port.rotation.y += ((introDone ? state.mouseSm.x * 0.16 : 0) - state.port.rotation.y) * 0.08;
+      const faceCam = -Math.atan2(-wordY, state.fitDist) * 1.1;   // word sits below the camera → turn it up so it keeps the bright reflection
+      state.port.rotation.x += ((introDone ? -state.mouseSm.y * 0.08 : 0) + faceCam - state.port.rotation.x) * 0.08;
+      state.port.position.y = wordY + s * 2.2;
+      redLight.intensity += ((hovered ? 26 : 6 * clamp01((t - T.ui) / 1)) - redLight.intensity) * 0.08;
+      redLight.position.set(hovered ? hovered.position.x : 0, wordY - 1, 2.4);
+
+      // subtitle under the left edge of PORTFOLIO
+      v3.set(-state.port.userData.width / 2 + 0.05, -state.port.userData.capH / 2 - 0.33, 0).applyMatrix4(state.port.matrixWorld).project(camera);
+      subEl.style.transform = `translate(${(v3.x * 0.5 + 0.5) * innerWidth}px, ${(-v3.y * 0.5 + 0.5) * innerHeight}px)`;
+      subEl.style.setProperty('--sub-o', String(portOpacity));
+
+      // ---- particles: static noise → gather into the portrait → push from cursor → scatter on scroll ----
+      if (particles) {
+        const P = particles, pos = P.pos, home = P.home, noise = P.noise, dir = P.dir;
+        const nIn = clamp01((t - T.noise) / 0.6), gIn = clamp01((t - T.gather) / 1.6);
+        P.pts.material.uniforms.uOpacity.value = easeOut(nIn) * (1 - s * 0.85);
+        const k = 1 - Math.exp(-Math.min(raw, 0.1) * (gIn > 0 ? 2 + 4 * gIn : 8));
+        raycaster.setFromCamera(state.mouse, camera);
+        const hasMouse = state.pointerIn && introDone && raycaster.ray.intersectPlane(plane, state.mouseWorld);
+        const mx = state.mouseWorld.x, my = state.mouseWorld.y, R = 1.15, R2 = R * R;
+        const scatter = s * 9, gathering = gIn > 0;
+        for (let i = 0; i < P.n; i++) {
+          const i3 = i * 3;
+          let tx, ty, tz;
+          if (!gathering) {                       // TV-static shimmer
+            tx = noise[i3] + Math.sin(time * 9 + i) * 0.04; ty = noise[i3 + 1] + Math.cos(time * 8 + i * 1.7) * 0.04; tz = noise[i3 + 2];
+          } else {
+            tx = home[i3] + dir[i3] * scatter; ty = home[i3 + 1] + dir[i3 + 1] * scatter; tz = home[i3 + 2] + dir[i3 + 2] * scatter;
+            if (P.kind[i]) { tx += Math.sin(time * 0.2 + i) * 0.3; ty += Math.cos(time * 0.17 + i * 1.3) * 0.2; }
+            else tz += Math.sin(time * 1.2 + home[i3] * 0.9 + home[i3 + 1] * 0.6) * 0.04;
+            if (hasMouse && !P.kind[i]) {
+              const dx = tx - mx, dy = ty - my, d2 = dx * dx + dy * dy;
+              if (d2 < R2) { const d = Math.sqrt(d2) || 0.001, f = (1 - d / R) * 0.9; tx += (dx / d) * f; ty += (dy / d) * f; tz += f * 0.8; }
+            }
+          }
+          pos[i3] += (tx - pos[i3]) * k; pos[i3 + 1] += (ty - pos[i3 + 1]) * k; pos[i3 + 2] += (tz - pos[i3 + 2]) * k;
+        }
+        P.pts.geometry.attributes.position.needsUpdate = true;
+      }
+
+      if (t >= T.sub) showSub();
+      if (t >= T.ui) showUI();
+      if (t >= T.end) finishIntro();
+      renderer.render(scene, camera);
+    }
+  }
+  </script>
+</body>
+</html>
